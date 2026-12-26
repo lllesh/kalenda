@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shy-slider-221361.framer.app/sitemap.xml
